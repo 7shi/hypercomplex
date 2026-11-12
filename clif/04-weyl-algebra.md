@@ -118,6 +118,24 @@ $$
 は$k = j+1$（$n$を法とする）の位置に1が並ぶ行列、すなわち$X^\dagger = X^{-1}$となる。
 &&&
 
+&&&rem 分解型複素数の直和分解との関係
+$n = 2$では$\omega = -1$で、離散平面波は$f_0 = \dfrac1{\sqrt2}\begin{pmatrix} 1 \\ 1 \end{pmatrix},\ f_1 = \dfrac1{\sqrt2}\begin{pmatrix} 1 \\ -1 \end{pmatrix}$です。ベクトル$\begin{pmatrix} x \\ y \end{pmatrix}$の離散平面波に関する成分は
+
+$$
+F^\dagger\begin{pmatrix} x \\ y \end{pmatrix} = \frac1{\sqrt2}\begin{pmatrix} x + y \\ x - y \end{pmatrix}
+$$
+
+となり、和と差が現れます。これは、分解型複素数$x + jy$を冪等元$e, e^*$の成分$(x+y,\ x-y)$に分ける同型の$\dfrac1{\sqrt2}$倍です。$n = 2$のシフト行列は交換行列で、分解型複素数に$j$を掛ける操作の表現行列でした。その固有ベクトルが冪等元$e, e^*$だったことが、シフト行列の固有ベクトルが離散平面波であることに対応しています。
+
+一般の$n$でも、離散平面波$f_k$の方向への射影は
+
+$$
+f_kf_k^\dagger = \frac1n\sum_{m=0}^{n-1}\omega^{km}X^m
+$$
+
+とシフト行列の多項式で書け、$X$を$j$と読めば冪等元$e = \dfrac{1+j}2,\ e^* = \dfrac{1-j}2$と同じ形をしています。離散平面波への分解は、冪等元による直和分解を$n$次に延ばしたものです。[[7shi-clif2]]
+&&&
+
 位相掛けと平行移動（クロックとシフト）は、離散フーリエ変換で互いに移り合います。運動量の定義$Pf_k = p_kf_k$は$P = F\operatorname{diag}(p_0,\dots,p_{n-1})F^\dagger$と書けますが、折り返す前の$p_k = \varepsilon k$を使えば$\operatorname{diag}(p_k) = Q$なので
 
 $$
