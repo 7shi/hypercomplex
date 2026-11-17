@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="264" viewBox="0 0 600 264" font-family="Noto Serif, BIZ UDPMincho, serif" font-size="15" fill="#333333">
+<rect width="600" height="264" fill="#ffffff"/>
+<text x="100.00" y="24.00" text-anchor="middle" font-size="15" fill="#333333">元の状態</text>
+<line x1="28.00" y1="124.00" x2="172.00" y2="124.00" stroke="#888888" stroke-width="1"/>
+<line x1="100.00" y1="196.00" x2="100.00" y2="52.00" stroke="#888888" stroke-width="1"/>
+<circle cx="100.00" cy="124.00" r="62" fill="none" stroke="#9db7d5" stroke-width="1"/>
+<line x1="100.00" y1="124.00" x2="139.22" y2="113.49" stroke="#1f5fa8" stroke-width="2.5"/>
+<polygon points="147.91,111.16 138.18,109.63 140.25,117.36" fill="#1f5fa8"/>
+<line x1="100.00" y1="124.00" x2="107.30" y2="96.76" stroke="#d9731a" stroke-width="2.5"/>
+<polygon points="109.63,88.07 103.43,95.73 111.16,97.80" fill="#d9731a"/>
+<path d="M119.32,118.82 A20,20 0 0 0 105.18,104.68" fill="none" stroke="#333333" stroke-width="1.2"/>
+<text x="161.43" y="112.54" text-anchor="middle" font-size="14" fill="#1f5fa8" font-style="italic">ψ<tspan dy="4" font-size="11" font-style="normal">0</tspan><tspan dy="-4"> </tspan></text>
+<text x="113.25" y="79.54" text-anchor="middle" font-size="14" fill="#d9731a" font-style="italic">ψ<tspan dy="4" font-size="11" font-style="normal">1</tspan><tspan dy="-4"> </tspan></text>
+<text x="100.00" y="220.00" text-anchor="middle" font-size="13" fill="#333333">位相の差 60°</text>
+<text x="300.00" y="24.00" text-anchor="middle" font-size="15" fill="#333333">両方を同じ角度だけ回す</text>
+<line x1="228.00" y1="124.00" x2="372.00" y2="124.00" stroke="#888888" stroke-width="1"/>
+<line x1="300.00" y1="196.00" x2="300.00" y2="52.00" stroke="#888888" stroke-width="1"/>
+<circle cx="300.00" cy="124.00" r="62" fill="none" stroke="#9db7d5" stroke-width="1"/>
+<line x1="300.00" y1="124.00" x2="339.22" y2="113.49" stroke="#cccccc" stroke-width="2.5"/>
+<polygon points="347.91,111.16 338.18,109.63 340.25,117.36" fill="#cccccc"/>
+<line x1="300.00" y1="124.00" x2="307.30" y2="96.76" stroke="#cccccc" stroke-width="2.5"/>
+<polygon points="309.63,88.07 303.43,95.73 311.16,97.80" fill="#cccccc"/>
+<line x1="300.00" y1="124.00" x2="317.16" y2="87.20" stroke="#1f5fa8" stroke-width="2.5"/>
+<polygon points="320.96,79.05 313.53,85.51 320.78,88.89" fill="#1f5fa8"/>
+<line x1="300.00" y1="124.00" x2="283.83" y2="100.90" stroke="#d9731a" stroke-width="2.5"/>
+<polygon points="278.66,93.53 280.55,103.19 287.10,98.61" fill="#d9731a"/>
+<path d="M308.45,105.87 A20,20 0 0 0 288.53,107.62" fill="none" stroke="#333333" stroke-width="1.2"/>
+<text x="326.88" y="71.36" text-anchor="middle" font-size="14" fill="#1f5fa8" font-style="italic">ψ<tspan dy="4" font-size="11" font-style="normal">0</tspan><tspan dy="-4"> </tspan></text>
+<text x="270.63" y="87.06" text-anchor="middle" font-size="14" fill="#d9731a" font-style="italic">ψ<tspan dy="4" font-size="11" font-style="normal">1</tspan><tspan dy="-4"> </tspan></text>
+<text x="300.00" y="220.00" text-anchor="middle" font-size="13" fill="#333333">位相の差 60°</text>
+<text x="300.00" y="240.00" text-anchor="middle" font-size="13" fill="#888888">同じ状態</text>
+<text x="500.00" y="24.00" text-anchor="middle" font-size="15" fill="#333333">一方だけを回す</text>
+<line x1="428.00" y1="124.00" x2="572.00" y2="124.00" stroke="#888888" stroke-width="1"/>
+<line x1="500.00" y1="196.00" x2="500.00" y2="52.00" stroke="#888888" stroke-width="1"/>
+<circle cx="500.00" cy="124.00" r="62" fill="none" stroke="#9db7d5" stroke-width="1"/>
+<line x1="500.00" y1="124.00" x2="539.22" y2="113.49" stroke="#cccccc" stroke-width="2.5"/>
+<polygon points="547.91,111.16 538.18,109.63 540.25,117.36" fill="#cccccc"/>
+<line x1="500.00" y1="124.00" x2="507.30" y2="96.76" stroke="#cccccc" stroke-width="2.5"/>
+<polygon points="509.63,88.07 503.43,95.73 511.16,97.80" fill="#cccccc"/>
+<line x1="500.00" y1="124.00" x2="539.22" y2="113.49" stroke="#1f5fa8" stroke-width="2.5"/>
+<polygon points="547.91,111.16 538.18,109.63 540.25,117.36" fill="#1f5fa8"/>
+<line x1="500.00" y1="124.00" x2="483.83" y2="100.90" stroke="#d9731a" stroke-width="2.5"/>
+<polygon points="478.66,93.53 480.55,103.19 487.10,98.61" fill="#d9731a"/>
+<path d="M519.32,118.82 A20,20 0 0 0 488.53,107.62" fill="none" stroke="#333333" stroke-width="1.2"/>
+<text x="561.43" y="112.54" text-anchor="middle" font-size="14" fill="#1f5fa8" font-style="italic">ψ<tspan dy="4" font-size="11" font-style="normal">0</tspan><tspan dy="-4"> </tspan></text>
+<text x="470.63" y="87.06" text-anchor="middle" font-size="14" fill="#d9731a" font-style="italic">ψ<tspan dy="4" font-size="11" font-style="normal">1</tspan><tspan dy="-4"> </tspan></text>
+<text x="500.00" y="220.00" text-anchor="middle" font-size="13" fill="#333333">位相の差 110°</text>
+<text x="500.00" y="240.00" text-anchor="middle" font-size="13" fill="#888888">別の状態</text>
+</svg>

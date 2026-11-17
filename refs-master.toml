@@ -203,6 +203,13 @@ files = [
   "hopf/05-entanglement.md",
 ]
 
+["berra-montiel-molgado"]
+type = "paper"
+title = "Polymer Quantum Mechanics as a Deformation Quantization"
+author = ["Jasel Berra-Montiel", "Alberto Molgado"]
+journal = "arXiv"
+year = 2018
+
 ["brw"]
 type = "paper"
 title = "On the Clifford Collineation, Transform and Similarity Groups I, II"
@@ -245,6 +252,14 @@ year = 1967
 files = [
   "qua/history.md",
 ]
+
+["donoho-stark"]
+type = "paper"
+title = "Uncertainty Principles and Signal Recovery"
+author = ["David L. Donoho", "Philip B. Stark"]
+journal = "SIAM Journal on Applied Mathematics"
+pages = "906–931"
+year = 1989
 
 ["dim7-8"]
 type = "website"
@@ -472,6 +487,14 @@ files = [
   "misc/exp-maclaurin-integral.md",
 ]
 
+["santhanam-tekumalla"]
+type = "paper"
+title = "Quantum Mechanics in Finite Dimensions"
+author = ["T. S. Santhanam", "A. R. Tekumalla"]
+journal = "Foundations of Physics"
+pages = "583–587"
+year = 1976
+
 ["schwinger-uob"]
 type = "paper"
 title = "Unitary Operator Bases"
@@ -494,6 +517,13 @@ files = [
   "qua/06-slerp.md",
   "qua/history.md",
 ]
+
+["singh-carroll"]
+type = "paper"
+title = "Modeling Position and Momentum in Finite-Dimensional Hilbert Spaces via Generalized Pauli Operators"
+author = ["Ashmeet Singh", "Sean M. Carroll"]
+journal = "arXiv"
+year = 2018
 
 ["sylvester"]
 type = "website"
@@ -612,6 +642,7 @@ url = "https://ja.wikipedia.org/wiki/%E4%BA%A4%E6%8F%9B%E9%96%A2%E4%BF%82_(%E9%8
 site = "Wikipedia"
 files = [
   "clif/04-weyl-algebra.md",
+  "clif/gca-schrodinger.md",
 ]
 
 ["wiki-cd"]
@@ -640,6 +671,7 @@ url = "https://en.wikipedia.org/wiki/Clifford_algebra"
 site = "Wikipedia"
 files = [
   "clif/01-representation.md",
+  "clif/gca-schrodinger.md",
   "qua/03-qua-tensor.md",
   "vec-oct/01-reflection.md",
 ]
@@ -707,6 +739,7 @@ files = [
   "clif/03-gpm-gca.md",
   "clif/04-weyl-algebra.md",
   "clif/05-schrodinger.md",
+  "clif/gca-schrodinger.md",
   "qua/02-nonion.md",
 ]
 
@@ -838,6 +871,7 @@ url = "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%BC%E3%83%
 site = "Wikipedia"
 files = [
   "clif/05-schrodinger.md",
+  "clif/gca-schrodinger.md",
 ]
 
 ["wiki-sedenion"]
@@ -919,4 +953,5 @@ url = "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%A4%E3%83%AB%E4%BB%A3%E6%95%
 site = "Wikipedia"
 files = [
   "clif/04-weyl-algebra.md",
+  "clif/gca-schrodinger.md",
 ]

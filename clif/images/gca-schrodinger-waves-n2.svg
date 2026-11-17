@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="270" viewBox="0 0 286 270" font-family="Noto Serif, BIZ UDPMincho, serif" font-size="15" fill="#333333">
+<rect width="286" height="270" fill="#ffffff"/>
+<text x="54" y="65" text-anchor="end"><tspan font-style="italic">k</tspan> = 0</text>
+<line x1="70.00" y1="60.00" x2="262.00" y2="60.00" stroke="#888888" stroke-width="1"/>
+<polyline points="70.00,20.00 74.80,20.00 79.60,20.00 84.40,20.00 89.20,20.00 94.00,20.00 98.80,20.00 103.60,20.00 108.40,20.00 113.20,20.00 118.00,20.00 122.80,20.00 127.60,20.00 132.40,20.00 137.20,20.00 142.00,20.00 146.80,20.00 151.60,20.00 156.40,20.00 161.20,20.00 166.00,20.00 170.80,20.00 175.60,20.00 180.40,20.00 185.20,20.00 190.00,20.00 194.80,20.00 199.60,20.00 204.40,20.00 209.20,20.00 214.00,20.00 218.80,20.00 223.60,20.00 228.40,20.00 233.20,20.00 238.00,20.00 242.80,20.00 247.60,20.00 252.40,20.00 257.20,20.00 262.00,20.00" fill="none" stroke="#9db7d5" stroke-width="2"/>
+<line x1="70.00" y1="60.00" x2="70.00" y2="20.00" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="2 2"/>
+<circle cx="70.00" cy="20.00" r="4.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="70.00" y="122.00" text-anchor="middle" font-size="12" fill="#888888">0</text>
+<line x1="166.00" y1="60.00" x2="166.00" y2="20.00" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="2 2"/>
+<circle cx="166.00" cy="20.00" r="4.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="166.00" y="122.00" text-anchor="middle" font-size="12" fill="#888888">1</text>
+<line x1="262.00" y1="60.00" x2="262.00" y2="20.00" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="2 2"/>
+<circle cx="262.00" cy="20.00" r="4.5" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="262.00" y="122.00" text-anchor="middle" font-size="12" fill="#888888">0</text>
+<text x="54" y="195" text-anchor="end"><tspan font-style="italic">k</tspan> = 1</text>
+<line x1="70.00" y1="190.00" x2="262.00" y2="190.00" stroke="#888888" stroke-width="1"/>
+<polyline points="70.00,150.00 74.80,150.49 79.60,151.96 84.40,154.36 89.20,157.64 94.00,161.72 98.80,166.49 103.60,171.84 108.40,177.64 113.20,183.74 118.00,190.00 122.80,196.26 127.60,202.36 132.40,208.16 137.20,213.51 142.00,218.28 146.80,222.36 151.60,225.64 156.40,228.04 161.20,229.51 166.00,230.00 170.80,229.51 175.60,228.04 180.40,225.64 185.20,222.36 190.00,218.28 194.80,213.51 199.60,208.16 204.40,202.36 209.20,196.26 214.00,190.00 218.80,183.74 223.60,177.64 228.40,171.84 233.20,166.49 238.00,161.72 242.80,157.64 247.60,154.36 252.40,151.96 257.20,150.49 262.00,150.00" fill="none" stroke="#9db7d5" stroke-width="2"/>
+<line x1="70.00" y1="190.00" x2="70.00" y2="150.00" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="2 2"/>
+<circle cx="70.00" cy="150.00" r="4.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="70.00" y="252.00" text-anchor="middle" font-size="12" fill="#888888">0</text>
+<line x1="166.00" y1="190.00" x2="166.00" y2="230.00" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="2 2"/>
+<circle cx="166.00" cy="230.00" r="4.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="166.00" y="252.00" text-anchor="middle" font-size="12" fill="#888888">1</text>
+<line x1="262.00" y1="190.00" x2="262.00" y2="150.00" stroke="#1f5fa8" stroke-width="1" stroke-dasharray="2 2"/>
+<circle cx="262.00" cy="150.00" r="4.5" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="262.00" y="252.00" text-anchor="middle" font-size="12" fill="#888888">0</text>
+</svg>

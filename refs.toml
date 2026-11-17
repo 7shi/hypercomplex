@@ -37,6 +37,7 @@ citation = "7shi, 四元数とホップファイブレーション 3 ブロッ�
 url = "https://mathlog.info/articles/aUC0EotUv0bdyXzusvAT"
 files = [
   "clif/05-schrodinger.md",
+  "clif/gca-schrodinger.md",
   "dirac/01-pauli.md",
   "hopf/05-entanglement.md",
   "hopf/06-clifford-gates.md",
@@ -188,6 +189,7 @@ files = [
 ["7shi-clif2"]
 files = [
   "clif/03-gpm-gca.md",
+  "clif/04-weyl-algebra.md",
   "em/03-waves.md",
   "em/05-lorentz.md",
   "oct/04-sedenion.md",
@@ -722,6 +724,7 @@ url = "https://mathlog.info/articles/3gMUAXJD714J2LtlfIqU"
 files = [
   "clif/03-gpm-gca.md",
   "clif/04-weyl-algebra.md",
+  "clif/gca-schrodinger.md",
   "lie/02-su2-so3.md",
   "lie/06-su3.md",
   "oct/04-sedenion.md",
@@ -997,6 +1000,11 @@ files = [
   "qua/history.md",
 ]
 
+["7shi-zeta"]
+files = [
+  "clif/gca-schrodinger.md",
+]
+
 ["baez"]
 files = [
   "lie/09-spin7-triality.md",
@@ -1007,6 +1015,11 @@ files = [
 ["bernevig"]
 files = [
   "hopf/05-entanglement.md",
+]
+
+["berra-montiel-molgado"]
+files = [
+  "clif/gca-schrodinger.md",
 ]
 
 ["brw"]
@@ -1037,6 +1050,11 @@ accessed = 2026-07-15
 site = "Dimensions"
 files = [
   "hopf/01-quaternion.md",
+]
+
+["donoho-stark"]
+files = [
+  "clif/gca-schrodinger.md",
 ]
 
 ["eakin-sathaye"]
@@ -1233,6 +1251,11 @@ files = [
   "misc/exp-maclaurin-integral.md",
 ]
 
+["santhanam-tekumalla"]
+files = [
+  "clif/gca-schrodinger.md",
+]
+
 ["schwinger-uob"]
 files = [
   "clif/04-weyl-algebra.md",
@@ -1242,6 +1265,11 @@ files = [
 files = [
   "qua/06-slerp.md",
   "qua/history.md",
+]
+
+["singh-carroll"]
+files = [
+  "clif/gca-schrodinger.md",
 ]
 
 ["sylvester"]
@@ -1360,6 +1388,7 @@ files = [
 ["wiki-ccr"]
 files = [
   "clif/04-weyl-algebra.md",
+  "clif/gca-schrodinger.md",
 ]
 
 ["wiki-cd"]
@@ -1381,6 +1410,7 @@ accessed = 2026-07-26
 site = "Wikipedia"
 files = [
   "clif/01-representation.md",
+  "clif/gca-schrodinger.md",
   "qua/03-qua-tensor.md",
   "vec-oct/01-reflection.md",
 ]
@@ -1450,6 +1480,7 @@ files = [
   "clif/03-gpm-gca.md",
   "clif/04-weyl-algebra.md",
   "clif/05-schrodinger.md",
+  "clif/gca-schrodinger.md",
   "qua/02-nonion.md",
 ]
 
@@ -1575,6 +1606,7 @@ files = [
 ["wiki-schrodinger"]
 files = [
   "clif/05-schrodinger.md",
+  "clif/gca-schrodinger.md",
 ]
 
 ["wiki-sedenion"]
@@ -1640,4 +1672,5 @@ files = [
 ["wiki-weyl-alg"]
 files = [
   "clif/04-weyl-algebra.md",
+  "clif/gca-schrodinger.md",
 ]
