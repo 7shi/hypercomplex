@@ -376,8 +376,11 @@ xi_z = sp.I * chk(xs) * sp.Matrix([1, zeta])
 f = 1 / (xi_z[0] * xi_z[1])
 z1 = sp.solve(xi_z[0], zeta)[0]
 z2 = sp.solve(xi_z[1], zeta)[0]
-res1 = sp.simplify(sp.residue(f, zeta, z1))
-res2 = sp.simplify(sp.residue(f, zeta, z2))
+# both poles are simple (xi_1, xi_2 are linear in zeta), so Res = 1 / (xi_1' xi_2) etc.
+# (sp.residue goes through series expansion and can stall depending on PYTHONHASHSEED)
+assert sp.diff(xi_z[0], zeta, 2) == 0 and sp.diff(xi_z[1], zeta, 2) == 0
+res1 = sp.simplify((1 / (sp.diff(xi_z[0], zeta) * xi_z[1])).subs(zeta, z1))
+res2 = sp.simplify((1 / (xi_z[0] * sp.diff(xi_z[1], zeta))).subs(zeta, z2))
 print("   residues:", sp.factor(res1), ",", sp.factor(res2))
 assert sp.simplify(res1 - 1 / sq(xs)) == 0 and sp.simplify(res1 + res2) == 0
 assert sp.simplify(box(1 / sq(xs))) == 0
