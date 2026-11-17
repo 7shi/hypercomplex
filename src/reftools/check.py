@@ -227,12 +227,15 @@ def sync_master_files(
 ) -> tuple[str, list[str]]:
     """Rewrite each slug's "files = [...]" block in refs-master.toml's raw
     text to match refs.toml's "files" list for that slug, leaving every other
-    field and the file's original slug order/formatting untouched. Slugs
-    missing from refs.toml, or with no "files" key there, are left as-is
-    (reported separately by find_master_mismatches). Returns the updated text
-    and the list of slugs whose files list actually changed.
+    field and the file's original slug order/formatting untouched. An entry
+    without a "files" block gets one appended at its end; the search never
+    crosses into the next entry. Slugs missing from refs.toml, or with no
+    "files" key there, are left as-is (reported separately by
+    find_master_mismatches). Returns the updated text and the list of slugs
+    whose files list actually changed.
     """
     changed: list[str] = []
+    next_header = re.compile(r"^\[", re.MULTILINE)
     for slug, m_entry in master.items():
         r_entry = refs.get(slug)
         if r_entry is None or "files" not in r_entry:
@@ -240,11 +243,22 @@ def sync_master_files(
         new_files = r_entry["files"]
         if new_files == m_entry.get("files"):
             continue
-        changed.append(slug)
+        header = re.search(r'^\["' + re.escape(slug) + r'"\]\n', text, re.MULTILINE)
+        if header is None:
+            continue
+        start = header.end()
+        nxt = next_header.search(text, start)
+        end = nxt.start() if nxt else len(text)
+        body = text[start:end]
         items = ",\n".join(f"  {toml_string(f)}" for f in new_files)
         new_block = f"files = [\n{items},\n]"
-        pattern = re.compile(r'(\["' + re.escape(slug) + r'"\].*?)files = \[.*?\]', re.DOTALL)
-        text = pattern.sub(lambda m: m.group(1) + new_block, text, count=1)
+        block = re.search(r"files = \[.*?\]", body, re.DOTALL)
+        if block:
+            body = body[: block.start()] + new_block + body[block.end() :]
+        else:
+            body = body.rstrip("\n") + "\n" + new_block + "\n" + ("\n" if nxt else "")
+        text = text[:start] + body + text[end:]
+        changed.append(slug)
     return text, changed
 
 

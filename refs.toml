@@ -39,6 +39,7 @@ files = [
   "clif/05-schrodinger.md",
   "clif/gca-schrodinger.md",
   "dirac/01-pauli.md",
+  "dirac/twistor.md",
   "hopf/05-entanglement.md",
   "hopf/06-clifford-gates.md",
   "hopf/07-real-qubit.md",
@@ -106,6 +107,7 @@ files = [
   "clif-analysis/06-summary.md",
   "dirac/01-pauli.md",
   "dirac/03-dirac.md",
+  "dirac/twistor.md",
   "em/01-static.md",
   "em/04-spacetime.md",
 ]
@@ -129,6 +131,7 @@ files = [
   "clif-analysis/04-quaternion.md",
   "clif-analysis/05-clifford.md",
   "clif-analysis/06-summary.md",
+  "dirac/twistor.md",
   "em/03-waves.md",
   "ktheory/03-clutching.md",
 ]
@@ -178,6 +181,7 @@ files = [
   "clif/02-split-complex.md",
   "clif/03-gpm-gca.md",
   "dirac/03-dirac.md",
+  "dirac/twistor.md",
   "em/04-spacetime.md",
   "ktheory/01-overview.md",
   "ktheory/02-vector-fields.md",
@@ -292,12 +296,14 @@ files = [
 files = [
   "dirac/03-dirac.md",
   "dirac/04-coupling.md",
+  "dirac/twistor.md",
 ]
 
 ["7shi-dirac3"]
 files = [
   "dirac/04-coupling.md",
   "dirac/05-limit.md",
+  "dirac/twistor.md",
 ]
 
 ["7shi-dirac4"]
@@ -355,6 +361,7 @@ files = [
   "dirac/03-dirac.md",
   "dirac/04-coupling.md",
   "dirac/05-limit.md",
+  "dirac/twistor.md",
   "em/05-lorentz.md",
   "em/06-potential.md",
   "em/07-retarded.md",
@@ -406,6 +413,7 @@ citation = "7shi, 四元数とホップファイブレーション 1 四元数�
 url = "https://mathlog.info/articles/enXfjr4Xvas6pfXLQddc"
 files = [
   "dirac/01-pauli.md",
+  "dirac/twistor.md",
   "hopf/02-spinor-tensor.md",
   "hopf/03-bloch-density.md",
   "hopf/04-extension.md",
@@ -443,6 +451,7 @@ citation = "7shi, 同次座標とホップファイブレーション, Mathlog, 
 url = "https://mathlog.info/articles/f5v2F6yOFhqtnpDtFtcP"
 files = [
   "clif/pga-cga.md",
+  "dirac/twistor.md",
   "hopf/01-quaternion.md",
   "ktheory/01-overview.md",
   "ktheory/03-clutching.md",
@@ -537,6 +546,11 @@ files = [
 ["7shi-kth7"]
 files = [
   "ktheory/08-atiyah-singer.md",
+]
+
+["7shi-ladder"]
+files = [
+  "dirac/twistor.md",
 ]
 
 ["7shi-leb2"]
@@ -768,6 +782,7 @@ files = [
 
 ["7shi-pga"]
 files = [
+  "dirac/twistor.md",
   "qua/history.md",
 ]
 
@@ -1125,6 +1140,11 @@ files = [
   "hopf/homogeneous.md",
 ]
 
+["huggett-tod"]
+files = [
+  "dirac/twistor.md",
+]
+
 ["hyodo-dp"]
 type = "website"
 citation = "兵藤 哲雄, 直積, 東京都立大学, 閲覧日 2024年5月24日, https://hyodo.fpark.tmu.ac.jp/class/2023/QM2/QM2_Note11c.pdf"
@@ -1205,6 +1225,11 @@ pages = "647-650"
 year = 1904
 files = [
   "qua/02-nonion.md",
+]
+
+["penrose-twistor"]
+files = [
+  "dirac/twistor.md",
 ]
 
 ["proj"]

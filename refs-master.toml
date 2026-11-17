@@ -209,6 +209,9 @@ title = "Polymer Quantum Mechanics as a Deformation Quantization"
 author = ["Jasel Berra-Montiel", "Alberto Molgado"]
 journal = "arXiv"
 year = 2018
+files = [
+  "clif/gca-schrodinger.md",
+]
 
 ["brw"]
 type = "paper"
@@ -260,6 +263,9 @@ author = ["David L. Donoho", "Philip B. Stark"]
 journal = "SIAM Journal on Applied Mathematics"
 pages = "906–931"
 year = 1989
+files = [
+  "clif/gca-schrodinger.md",
+]
 
 ["dim7-8"]
 type = "website"
@@ -350,6 +356,16 @@ pages = "637–665"
 year = 1931
 files = [
   "hopf/homogeneous.md",
+]
+
+["huggett-tod"]
+type = "book"
+title = "An Introduction to Twistor Theory"
+author = ["S. A. Huggett", "K. P. Tod"]
+publisher = "Cambridge University Press"
+year = 1994
+files = [
+  "dirac/twistor.md",
 ]
 
 ["hyodo-dp"]
@@ -447,6 +463,17 @@ files = [
   "qua/02-nonion.md",
 ]
 
+["penrose-twistor"]
+type = "paper"
+title = "Twistor Algebra"
+author = ["Roger Penrose"]
+journal = "Journal of Mathematical Physics"
+pages = "345–366"
+year = 1967
+files = [
+  "dirac/twistor.md",
+]
+
 ["proj"]
 type = "website"
 title = "射影行列のイメージと楽しい公式"
@@ -494,6 +521,9 @@ author = ["T. S. Santhanam", "A. R. Tekumalla"]
 journal = "Foundations of Physics"
 pages = "583–587"
 year = 1976
+files = [
+  "clif/gca-schrodinger.md",
+]
 
 ["schwinger-uob"]
 type = "paper"
@@ -524,6 +554,9 @@ title = "Modeling Position and Momentum in Finite-Dimensional Hilbert Spaces via
 author = ["Ashmeet Singh", "Sean M. Carroll"]
 journal = "arXiv"
 year = 2018
+files = [
+  "clif/gca-schrodinger.md",
+]
 
 ["sylvester"]
 type = "website"

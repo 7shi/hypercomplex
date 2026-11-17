@@ -92,6 +92,16 @@
 - **ジッターベヴェーグング、ローレンツ力（エーレンフェストの定理の時空版）**：扱わない
 - **$g=2$とサイクロトロン運動**：01の最後で、$g=2$ならスピンの回転子の方程式がem/05の固有速度の回転子の方程式と同じ形になることを示し、05で回収する
 
+# 単発記事：ツイスターと光線の空間
+
+[PLAN.md](../PLAN.md)の「ツイスター理論」のコンセプトを概説する単発記事`twistor.md`（slug `7shi-twistor`）を、シリーズ本編とは別に置いた。02のエルミート行列表示$\hat X$をそのまま使えるので、文献の添字記法（$\omega^A,\pi_{A'}$）は導入せず、列ベクトルと$2\times2$行列で書く。
+
+- **記号**：文献の$\omega^A$は擬スカラー$\omega$と衝突するので、ツイスターを$Z=(\xi,\eta)$と書く。$\eta$が向き（文献の$\pi_{A'}$）、$\xi$が位置の情報（文献の$\omega^A$）。03の$\psi=\phi+\eta\sigma_3$の$\eta$とは別物
+- **接続関係**：$\xi=i\check X\eta$、$\check X=\operatorname{adj}\hat X$（$\gamma_0x$の行列）。$\hat X$をそのまま使うと$\hat K\eta\ne0$で、解の光線の向きが$\eta$の対蹠点になる。余因子行列なら$\check K\eta=0$で、向きが$\eta\eta^\dagger$に揃う。変換則は$\eta\mapsto\hat R\eta$、$\xi\mapsto(\hat R^\dagger)^{-1}\xi$
+- **ヘステネス形式との対応**：$\hat\psi=(c_1,c_2)$に対して$\eta=c_1$、$\xi=\varepsilon c_2^*$。$\langle Z,Z\rangle=2\langle\psi\tilde\psi\rangle_0=2\rho\cos\beta$、$iZ\leftrightarrow\psi\,\omega\sigma_3$、並進は$\psi\mapsto\psi-\omega\,a\psi P_+\gamma_0$。ツイスター全体を時空代数で書く定式化（Lasenby・Doran・Gullの2スピノル・ツイスターの論文）とは照合していない。時空の共形幾何代数$\operatorname{Cl}_{2,4}(\mathbb R)$による定式化とともに、幾何代数版を書くときの課題
+- **ロビンソン合同**：$Z_0=((0,a),(0,1))$に対して、$x_0=0$での向きは$q\mathbf kq^*$（$q=a-\boldsymbol x$）。立体射影したホップファイバーに接することは有理点での確認に留め、記事でも証明していない。時刻$x_0$では$x_3$を$x_3+x_0$に置き換えた形になる
+- **ペンローズ変換**：スカラー場（次数$-2$）だけを扱い、$\sum_k(\hat\sigma_k\eta)(\hat\sigma_k\eta)^T=\eta\eta^T$から$\square f(i\check X\eta)=0$を示す。ヘリシティを持つ場（次数$-2h-2$）、コホモロジー、無限遠（共形コンパクト化）、非線形重力子・ウォード対応は扱っていない
+
 # 検証コード
 
 `check/`に置き、`uv run`で実行する（一覧は[check/README.md](check/README.md)）。emシリーズで一般化した`src/common/clifford.py`（$\operatorname{Cl}_{p,q}$のビットマスク実装と$D$）を使う。記事化の前に確かめた事項：
