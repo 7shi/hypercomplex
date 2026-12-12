@@ -245,7 +245,7 @@ $$
 &&&
 
 &&&rem 物理定数を戻す
-プランク定数$\hbar$と質量$m$を戻した標準形は
+換算プランク定数$\hbar$と質量$m$を戻した標準形は
 
 $$
 i\hbar\frac{\partial\psi}{\partial t} = -\frac{\hbar^2}{2m}\frac{\partial^2\psi}{\partial x^2} + V(x)\psi
