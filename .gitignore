@@ -15,3 +15,6 @@ refs/*.html
 
 # Images converted for upload
 */images/*.png
+
+# Lean build output
+.lake/

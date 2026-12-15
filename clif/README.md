@@ -22,3 +22,7 @@
 ## 検証コード
 
 各記事の数式を検証するコードは[check/README.md](check/README.md)にまとめています。
+
+## Lean による証明
+
+[一般化クリフォード代数から正準量子化へ](gca-schrodinger.md)の数学的な主張をLean 4で証明したものを[lean/README.md](lean/README.md)にまとめています。
